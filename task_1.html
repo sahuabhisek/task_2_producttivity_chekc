@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>My Task Manager</h1>
+                <p>Organize your work. Achieve your goals.</p>
+            </div>
+            <span class="logo">✓</span>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="activeTasks">0</h3>
+                <p>Active Tasks</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+        </section>
+
+        <section class="add-section">
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    required
+                >
+
+                <select id="categoryInput">
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Study">Study</option>
+                </select>
+
+                <input type="date" id="dateInput">
+
+                <button type="submit" id="submitBtn">
+                    Add Task
+                </button>
+            </form>
+        </section>
+
+        <section class="task-section">
+
+            <div class="toolbar">
+                <h2>My Tasks</h2>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search tasks..."
+                >
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="All">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="Active">
+                    Active
+                </button>
+
+                <button class="filter-btn" data-filter="Completed">
+                    Completed
+                </button>
+            </div>
+
+            <div id="taskList"></div>
+
+            <p id="emptyMessage">
+                No tasks found. Add your first task!
+            </p>
+
+        </section>
+
+        <footer>
+            <p>Productivity Task Manager | Built with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
